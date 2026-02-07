@@ -17,7 +17,18 @@ Given a testnet tx hash and an ERC-20 token address (USDC), it:
 
 ## Usage
 
-Run with an EVM JSON-RPC endpoint (testnet):
+### Solana devnet (SPL USDC)
+
+```bash
+node src/verify-spl-usdc-transfer.js \
+  --rpc https://api.devnet.solana.com \
+  --sig <TX_SIGNATURE> \
+  --mint 4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU \
+  --decimals 6 \
+  --symbol USDC
+```
+
+### EVM testnet (ERC-20 USDC)
 
 ```bash
 node src/verify-erc20-transfer.js \

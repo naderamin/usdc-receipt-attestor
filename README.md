@@ -17,7 +17,20 @@ It:
 - (optionally) filters by `--to` / `--from`
 - returns an attestation JSON you can store, sign, or include in submissions
 
-## Quick start
+## Quick start (Solana devnet)
+
+USDC devnet mint (commonly used): `4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU`
+
+```bash
+node src/verify-spl-usdc-transfer.js \
+  --rpc https://api.devnet.solana.com \
+  --sig YOUR_TX_SIGNATURE \
+  --mint 4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU \
+  --decimals 6 \
+  --symbol USDC
+```
+
+## Quick start (EVM testnet)
 
 ```bash
 node src/verify-erc20-transfer.js \
