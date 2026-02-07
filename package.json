@@ -1,0 +1,10 @@
+{
+  "name": "usdc-receipt-attestor",
+  "version": "0.1.0",
+  "description": "Verify ERC-20 (USDC) testnet transfers from a tx hash and output an attestation JSON.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "verify": "node src/verify-erc20-transfer.js"
+  }
+}
